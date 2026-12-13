@@ -1,6 +1,6 @@
 # I3S Server
 
-A lightweight, high-performance I3S (Indexed 3D Scene Service) server built with [Elysia](https://elysiajs.com/) and Bun runtime. Designed to efficiently serve 3D scene data from SLPK (Scene Layer Package) archives with minimal configuration.
+I3S (Indexed 3D Scene Layer) server that streams SLPK archives with [Elysia](https://elysiajs.com/) and the Bun runtime. Drop a `.slpk` file in, query it over HTTP — no database, no preprocessing, minimal configuration.
 
 ## 🚀 Features
 
@@ -262,9 +262,13 @@ bun dev
 4. Push to branch: `git push origin feature/amazing-feature`
 5. Open a Pull Request
 
-## 📄 License
+## License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+MIT — see the [LICENSE](LICENSE) file for details.
+
+## Links
+
+- [Issues](https://github.com/Muromi-Rikka/i3s-server/issues)
 
 ## 🙏 Acknowledgments
 
